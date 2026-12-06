@@ -19,7 +19,7 @@ My interests currently include the ___union___<sup>[1](#user-content-fn-union)</
 ```
 
 ```math
-\text{where } \tau_0 = \text{now (December 5, 2026 UTC), }\ \mathcal{I}(\tau) = \text{my interests at time } \tau\text{,}
+\text{where } \tau_0 = \text{now (December 6, 2026 UTC), }\ \mathcal{I}(\tau) = \text{my interests at time } \tau\text{,}
 ```
 
 ```math
